@@ -2,3 +2,4 @@ Nama: Salman
 Belajar: Git dan Github
 tujuan: untuk ujian
 keahlian: jaringan komputer
+Target: Menjadi Network 
