@@ -1,0 +1,3 @@
+Nama: Salman
+Belajar: Git dan Github
+tujuan: untuk ujian
